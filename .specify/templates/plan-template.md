@@ -31,7 +31,15 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+| Principle | Gate Question | Status |
+|-----------|---------------|--------|
+| I. Architecture-First | Is the system design documented in this plan before any code is written? | [ ] PASS / [ ] FAIL |
+| II. Spec Traceability | Does every FR-xxx and SC-xxx in spec.md map to a task and a test? | [ ] PASS / [ ] FAIL |
+| III. Mandatory Test Coverage | Are test tasks written first (TDD)? Is 80% coverage enforced in CI? | [ ] PASS / [ ] FAIL |
+| IV. Security by Design | Has threat modeling been performed for all new data flows/trust boundaries? | [ ] PASS / [ ] FAIL |
+| V. Human Approval Gates | Are all irreversible operations (deploy, migration, deletion) gated on human confirmation? | [ ] PASS / [ ] FAIL |
+
+Any FAIL MUST be resolved or documented with justification in the Complexity Tracking table below.
 
 ## Project Structure
 
