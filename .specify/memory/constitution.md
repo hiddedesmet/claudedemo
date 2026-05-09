@@ -22,7 +22,7 @@ Templates requiring updates:
 Deferred TODOs: none
 -->
 
-# iasaclaudedemo Constitution
+# claudedemo Constitution
 
 ## Core Principles
 
